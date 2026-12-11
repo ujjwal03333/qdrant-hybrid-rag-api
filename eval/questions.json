@@ -1,0 +1,74 @@
+[
+  {
+    "question": "What does error E4021 mean and how do I fix it?",
+    "expected_doc": "handbook-3"
+  },
+  {
+    "question": "How quickly must I acknowledge a SEV1 page?",
+    "expected_doc": "handbook-2"
+  },
+  {
+    "question": "Will rolling back a release revert my schema changes?",
+    "expected_doc": "handbook-1"
+  },
+  {
+    "question": "When is a deploy automatically reverted?",
+    "expected_doc": "handbook-0"
+  },
+  {
+    "question": "How long can I keep access to the production database?",
+    "expected_doc": "handbook-4"
+  },
+  {
+    "question": "When should an old feature toggle be deleted?",
+    "expected_doc": "handbook-5"
+  },
+  {
+    "question": "How long are audit logs retained?",
+    "expected_doc": "handbook-6"
+  },
+  {
+    "question": "What happens to untagged GPU machines?",
+    "expected_doc": "handbook-7"
+  },
+  {
+    "question": "Is re-embedding unchanged documents expensive?",
+    "expected_doc": "handbook-8"
+  },
+  {
+    "question": "How many vacation days carry over to next year?",
+    "expected_doc": "handbook-9"
+  },
+  {
+    "question": "Payment webhook signature rejected, what should I rotate?",
+    "expected_doc": "handbook-3"
+  },
+  {
+    "question": "Who approves production DB access?",
+    "expected_doc": "handbook-4"
+  },
+  {
+    "question": "Customers can't sign in, how fast do I need to respond?",
+    "expected_doc": "handbook-2"
+  },
+  {
+    "question": "How long do we hold on to application logs and audit trails?",
+    "expected_doc": "handbook-6"
+  },
+  {
+    "question": "Which approval do I need before querying prod data?",
+    "expected_doc": "handbook-4"
+  },
+  {
+    "question": "What triggers a notification about overspending?",
+    "expected_doc": "handbook-7"
+  },
+  {
+    "question": "Can I turn off verification to make the payment errors stop?",
+    "expected_doc": "handbook-3"
+  },
+  {
+    "question": "Are vectors recomputed for documents that did not change?",
+    "expected_doc": "handbook-8"
+  }
+]
