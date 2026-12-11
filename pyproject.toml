@@ -44,4 +44,8 @@ ignore_missing_imports = true
 files = ["src"]
 
 [tool.pytest.ini_options]
+filterwarnings = [
+    # FastAPI's TestClient re-exports Starlette's, which warns about httpx; not our code.
+    "ignore:Using `httpx` with `starlette.testclient` is deprecated",
+]
 testpaths = ["tests"]
