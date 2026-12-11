@@ -89,4 +89,4 @@ The hash embedder is lexical, not semantic, and the fixture is tiny and syntheti
 
 ## License
 
-MIT. Work on this project was done with help from an AI coding assistant; I reviewed it and the tests run offline.
+MIT. Built with help from an AI coding assistant; the tests run fully offline.
